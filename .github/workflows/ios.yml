@@ -20,7 +20,7 @@ jobs:
       - name: Build web (produção)
         working-directory: app
         env: { VITE_BUILD: '${{ github.run_number }}' }
-        run: npm install --no-audit --no-fund && npm run build
+        run: npm ci --no-audit --no-fund && npm run build
       - name: Projeto iOS (Capacitor)
         working-directory: app
         run: |
