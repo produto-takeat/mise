@@ -33,7 +33,7 @@ jobs:
       - name: Build web (produção, sem ferramentas de teste)
         working-directory: app
         env: { VITE_BUILD: '${{ github.run_number }}' }
-        run: npm install --no-audit --no-fund && npm run build
+        run: npm ci --no-audit --no-fund && npm run build
       - name: Compilar APK de produção (release sem assinatura; assina no passo seguinte)
         working-directory: app
         env: { BUILD_NUMBER: '${{ github.run_number }}' }

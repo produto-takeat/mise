@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-node@v5
         with: { node-version: 22 }
       - working-directory: app
-        run: npm install --no-audit --no-fund && npm run build
+        run: npm ci --no-audit --no-fund && npm run build
       - uses: actions/upload-pages-artifact@v5
         with: { path: app/dist }
       - id: d
